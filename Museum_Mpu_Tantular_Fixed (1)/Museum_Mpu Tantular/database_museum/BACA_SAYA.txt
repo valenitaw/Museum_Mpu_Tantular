@@ -1,0 +1,12 @@
+CARA PAKAI
+1. Nyalakan Apache dan MySQL di XAMPP.
+2. Buka http://localhost/phpmyadmin -> tab "Import" -> pilih museum_mpu_tantular.sql -> klik Kirim/Go.
+3. Salin buat_admin.php ke folder proyek (sejajar dengan koneksi.php).
+4. Buka http://localhost/Museum_Mpu%20Tantular/buat_admin.php satu kali.
+5. Hapus buat_admin.php.
+6. Login di login.php:  admin@museum.com / admin123  (ganti password setelah selesai).
+
+CATATAN
+- Foto contoh (IMG_0716.jpg, dst.) harus ada di folder proyek, atau di folder uploads/.
+  Kalau file tidak ada, gambar kartu akan kosong; edit lewat tombol Edit.
+- Kalau database sudah berisi data penting, jangan import file ini (tabel lama dihapus).
